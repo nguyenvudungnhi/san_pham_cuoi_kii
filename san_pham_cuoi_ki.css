@@ -1,0 +1,58 @@
+*{
+    margin:0;
+    padding:0;
+}
+header{
+    background-color: rgb(225, 252, 243);
+    display:flex;
+    align-items: center;
+}
+/*kích thước logo*/
+#logo{
+    height: 35px;
+    width: auto;
+    mix-blend-mode: multiply;
+    object-fit: contain;
+}
+.khung_logo,
+nav{
+    display: flex;
+    align-items: center;
+}
+nav div{
+    display: flex;
+    align-items: flex-end;
+}
+/* logo thanh nav*/
+nav div img{
+    height: 20px;
+    width: 20px;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+a{
+    font-size: 17px;
+}
+
+/*thanh tìm kiếm*/
+#tim-kiem{
+    border: 1px solid grey;
+    border-radius: 999px;
+    max-width: 240px;
+    min-width: 0;
+    height: 28px;
+    padding: 0 5px;
+}
+#tim-kiem input{
+    border: none;
+    outline: none;
+    background: transparent;
+}
+#tim-kiem img{
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+    filter: grayscale(1) contrast(300%) brightness(115%);
+    mix-blend-mode: multiply;
+}
+/*select*/

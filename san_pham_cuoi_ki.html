@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Thảo luận và chia sẻ tài nguyên</title>
+    <link rel="stylesheet" href="san_pham_cuoi_ki.css">
+    <script src="san_pham_cuoi_ki.js" defer></script>
+</head>
+<body>
+
+    <!--đầu-->
+    <header>
+        <!--logo và tên web-->
+        <div class="khung_logo"> 
+            <div><img src="photo/logo_web.jpg" alt="logo web" id="logo"></div>
+            <div>
+                <h3>LMS</h3>
+                <p style="font-weight: lighter;
+                          font-family: sans-serif;">Nơi chia sẻ tài liệu</p> 
+            </div>
+        </div>
+        <!--thanh điều hướng-->
+        <nav>
+            <div>
+                <img src="photo/logo_thao_luan.jpg" >
+                <a>Thảo luận</a>
+            </div>
+            <div>
+                <img src="photo/logo_tai_lieu.jpg">
+                <a>Kho tài liệu</a>
+            </div>
+            <div>
+                <img src="photo/logo_ban_be.jpg">
+                <a>Bạn bè</a>
+            </div>
+            <div>
+                <img src="photo/logo_kiem_duyett.jpg">
+                <a>Kiểm duyệt</a>
+            </div>
+            <div>
+                <img src="photo/logo_ca_nhanf.jpg">
+                <a>Cá nhân</a>
+            </div>
+        </nav>
+        <!--thanh tìm kiếm-->
+        <div id="tim-kiem" style="display: flex; 
+                                  align-items: center;">
+            <img src="photo/logo_tim_kiem.jpg"
+                 style="height: 20px; 
+                        width: 20px;
+                        mix-blend-mode: multiply;
+                        object-fit: contain;">
+            <input type="search" id="search" placeholder="Tìm kiếm...">
+        </div>
+        <!--vai trò-->
+        <div>
+            <label for="lua-chon">Vai trò: </label>
+            <select id="lua-chon">
+                <option>Thành viên</option>
+                <option>Người đăng bài</option>
+                <option>Kiểm duyệt</option>
+            </select>
+        </div>
+    </header>
+</body>
+</html>
